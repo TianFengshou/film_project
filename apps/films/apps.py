@@ -1,0 +1,8 @@
+"""Films app configuration."""
+from django.apps import AppConfig
+
+
+class FilmsConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "apps.films"
+    verbose_name = "影视管理"
