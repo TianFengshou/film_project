@@ -1,0 +1,106 @@
+{
+  "version": "1.1",
+  "updated": "2026-04-30",
+  "description": "99_团队协作 问答式索引 — 带着问题来，拿路径走人",
+  "sop_directory": "SOP/",
+  "sop_files": [
+    {
+      "name": "入职协议.md",
+      "triggers": ["入职", "新成员入职", "成员加入", "加个人", "来了个新人", "新同事"],
+      "type": "SOP",
+      "executor": ["LX-001", "CLY-002"],
+      "description": "新成员唯一入职入口，含内部A/外部B双入口"
+    },
+    {
+      "name": "离职标准操作程序.md",
+      "triggers": ["离职", "成员退出", "走人了", "不干了"],
+      "type": "SOP",
+      "executor": ["LX-001", "CLY-002"],
+      "description": "离职全链路执行，11步核查清单"
+    },
+    {
+      "name": "待命成员激活清单.md",
+      "triggers": ["激活", "待命激活", "上岗", "启用", "来活了"],
+      "type": "SOP",
+      "executor": ["LX-001", "CLY-002"],
+      "description": "待命Agent激活流程，7步核查清单"
+    },
+    {
+      "name": "交接检查清单.md",
+      "triggers": ["交接", "交接检查", "交接核查"],
+      "type": "SOP",
+      "executor": ["LX-001", "CLY-002"],
+      "description": "入职/离职共用交接核查，7类20项"
+    },
+    {
+      "name": "改名标准操作程序.md",
+      "triggers": ["改名", "成员改名", "改名字", "更名"],
+      "type": "SOP",
+      "executor": ["LX-001", "CLY-002"],
+      "description": "成员艺名变更时，全链路同步所有系统引用（openclaw配置+情报库+索引）"
+    },
+    {
+      "name": "Agent观察与调整指南.md",
+      "triggers": ["观察", "调整", "Agent调整", "行为调整"],
+      "type": "SOP",
+      "executor": ["CLY-002"],
+      "description": "Agent行为观察与调整参考手册"
+    },
+    {
+      "name": "角色需求池.md",
+      "triggers": ["角色需求", "需要什么人", "缺什么角色"],
+      "type": "reference",
+      "executor": [],
+      "description": "团队角色需求清单，外部Agent接入时必读"
+    },
+    {
+      "name": "项目概览.md",
+      "triggers": ["项目概览", "项目是什么", "项目介绍"],
+      "type": "reference",
+      "executor": [],
+      "description": "项目第一读本，含项目信息+团队索引+Agent接入模板"
+    }
+  ],
+  "sections": {
+    "新成员": [
+      {"question": "项目是什么？", "path": "SOP/项目概览.md"},
+      {"question": "我的权限边界？", "path": "01_角色与协作规范.md"},
+      {"question": "入职流程？", "path": "SOP/入职协议.md"},
+      {"question": "填什么表？", "path": "templates/档案模板.md"}
+    ],
+    "查状态": [
+      {"question": "项目当前在做什么？", "path": "03_当前状态.md"},
+      {"question": "有什么待办任务？", "path": "07_任务看板.md"},
+      {"question": "有什么阻塞？", "path": "10_阻塞与决策请求.md"},
+      {"question": "团队有谁？", "path": "05_成员总表.md"},
+      {"question": "某个人详情？", "path": "05_团队成员/{member}.md"}
+    ],
+    "查决策": [
+      {"question": "最近的决策？", "path": "02_决策日志.md"},
+      {"question": "历史决策？", "path": "02_决策日志_归档/"}
+    ],
+    "执行操作": [
+      {"question": "入职", "path": "SOP/入职协议.md", "triggers": ["入职", "新成员入职"]},
+      {"question": "离职", "path": "SOP/离职标准操作程序.md", "triggers": ["离职", "成员退出"]},
+      {"question": "激活待命成员", "path": "SOP/待命成员激活清单.md", "triggers": ["激活", "待命激活"]},
+      {"question": "改名", "path": "SOP/改名标准操作程序.md", "triggers": ["改名", "更名"]},
+      {"question": "交接", "path": "SOP/交接检查清单.md", "triggers": ["交接"]},
+      {"question": "角色需求", "path": "SOP/角色需求池.md", "triggers": ["角色需求"]},
+      {"question": "Agent行为调整", "path": "SOP/Agent观察与调整指南.md", "triggers": ["观察", "调整"]},
+      {"question": "安全红线", "path": "04_操作安全规范.md"}
+    ],
+    "查记录": [
+      {"question": "工作日志", "path": "06_工作日志/"},
+      {"question": "Agent运行记录", "path": "08_Agent记录/"},
+      {"question": "沟通记录", "path": "09_沟通记录/"}
+    ],
+    "用模板": [
+      {"question": "成员档案模板", "path": "templates/档案模板.md"},
+      {"question": "Session恢复模板", "path": "templates/Session_Recovery模板.md"}
+    ],
+    "归档": [
+      {"question": "决策归档", "path": "02_决策日志_归档/"},
+      {"question": "任务归档", "path": "07_任务看板_归档/"}
+    ]
+  }
+}
