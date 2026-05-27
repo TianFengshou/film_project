@@ -2,3 +2,9 @@
 /.obsidian
 *.canvas
 *.base
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env

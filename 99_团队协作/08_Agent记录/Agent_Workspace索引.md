@@ -11,6 +11,7 @@
 |-------|-----|--------------|-----------|---------|-------------|------|
 | 夏棠 | XT-005 | C:\Users\TianFeng\.qclaw\workspace-gy8z83rwmynigmc7 | content-repurposer（内容拆解/金句提取/跨平台适配） | projects/奔现系列/01_内容改编/ | PROJECT.md（根目录） | 🟢活跃（试用期） |
 | 姜莱 | WS-006 | C:\Users\TianFeng\.qclaw\workspace-oxadh70d3wxjeohl | 文案大师Skill（剧本润色/情绪文案/钩子设计/多平台文案） | projects/奔现系列/01_产出/ | PROJECT.md（根目录） | 🟢活跃（试用期） |
+| 小洛 | LX-001 | C:\Users\TianFeng\.qclaw\workspace-agent-94259b2a | obsidian-link-tool（链接健康检查/断链/孤岛/重命名） | —（SOP代理，无独立产出目录） | AGENTS.md | 🟢活跃 |
 
 ---
 
